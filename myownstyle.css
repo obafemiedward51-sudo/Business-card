@@ -1,0 +1,26 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+ 
+}
+.card{
+  
+  padding: 20px;
+  display: flex;
+justify-content: space-around;
+width: 400px;
+margin: 0 auto;
+text-align: center;
+background-color: #ddebf8;
+border-bottom: 5px solid paleturquoise;
+
+}
+.selfie{
+  width: 100px;
+}
+.circle{
+  width: 100px;
+  background-color: red;
+  height: 100px;
+  border-radius: 100px;
+  margin: 50px auto;
+}
